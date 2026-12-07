@@ -5,7 +5,7 @@
   <a href="https://pku-value-lab.github.io/MomentMem"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project Page"></a>
 </p>
 
-**Visual moment memory for robotic manipulation.** A VLM memorizer saves transient visual evidence as keyframes. A VLA executor uses these memories to act. VMBench contains nine tasks that require this capability.
+**Visual moment memory for robotic manipulation.** A VLM memorizer saves transient visual evidence as keyframes. A VLA executor uses these memories to act. VMBench contains nine tasks that require this capability. VMBench is built on ManiSkill; its nine tasks, visual OOD variants, data generation, and closed-loop evaluation are in [maniskill_env/](maniskill_env/).
 
 ![Overview of VMBench and MomentMem](assets/teaser.png)
 
